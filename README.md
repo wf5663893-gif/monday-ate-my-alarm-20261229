@@ -9,3 +9,7 @@ My alarm did go off—Monday hit snooze on me first.
 Run: `python3 main.py`
 
 Bounty: https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0
+
+The whole entry is that single excuse line.
+It needs no arguments, no input, and no dependencies.
+Monday, as ever, started it.
